@@ -1,0 +1,33 @@
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f7f7f8;
+  color: #1a1a1a;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #16171d;
+    color: #f3f4f6;
+  }
+
+  .card {
+    background: #1f2028 !important;
+    border-color: #2e303a !important;
+  }
+
+  .card__text,
+  .subtitle {
+    color: #9ca3af !important;
+  }
+}
